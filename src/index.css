@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global Salesforce-style overrides */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f4f6f9;
+}
+
+/* Custom Salesforce styling */
+.salesforce-card {
+  @apply bg-white border border-gray-200 rounded-lg shadow-sm;
+}
+
+.salesforce-button {
+  @apply bg-salesforce-blue text-white px-4 py-2 rounded border border-salesforce-blue hover:bg-salesforce-blue-dark transition-colors;
+}
+
+.salesforce-button-outline {
+  @apply bg-white text-salesforce-blue px-4 py-2 rounded border border-gray-300 hover:bg-gray-50 transition-colors;
+}
